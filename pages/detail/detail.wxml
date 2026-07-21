@@ -1,0 +1,69 @@
+<!-- pages/detail/detail.wxml -->
+<view class="container" wx:if="{{poem}}">
+  <!-- 安全区 -->
+  <status-bar />
+
+  <!-- 导航栏 -->
+  <view class="nav">
+    <view class="back" bindtap="onBack">◀ 返回</view>
+    <view class="nav-title">诗歌</view>
+    <view class="menu" bindtap="onMenuTap">⋮</view>
+  </view>
+
+  <!-- 诗歌内容 -->
+  <scroll-view class="content-scroll" scroll-y enhanced show-scrollbar="{{false}}">
+    <!-- 标题 + 作者 + 日期 -->
+    <view class="header-area">
+      <text class="poem-title">{{poem.title}}</text>
+      <view class="byline">
+        <text class="author">{{poem.author || '匿名'}}</text>
+        <text class="dot"> · </text>
+        <text class="date">{{createdDate}}</text>
+      </view>
+    </view>
+
+    <!-- 正文 -->
+    <view class="poem-body">
+      <text class="poem-content">{{poem.content}}</text>
+    </view>
+
+    <view class="divider" wx:if="{{poem.mood}}"></view>
+
+    <!-- 心情随记 -->
+    <view class="mood-block" wx:if="{{poem.mood}}">
+      <text class="mood-icon">💭</text>
+      <text class="mood-text">“{{poem.mood}}”</text>
+    </view>
+
+    <!-- 标签 -->
+    <view class="detail-tags" wx:if="{{poem.tags && poem.tags.length}}">
+      <text class="tag" wx:for="{{poem.tags}}" wx:key="index">#{{item}}</text>
+    </view>
+
+    <!-- 所属诗集 -->
+    <view class="collections" wx:if="{{poemCollections.length > 0}}">
+      <text class="collections-label">📚 所属诗集：</text>
+      <text class="collection-item" wx:for="{{poemCollections}}" wx:key="id">{{item.name}}</text>
+    </view>
+
+    <!-- 底部占位 -->
+    <view style="height: 160rpx;"></view>
+  </scroll-view>
+
+  <!-- 底部操作栏 -->
+  <view class="bottom-bar">
+    <view class="left" bindtap="onToggleFavorite">
+      <text class="heart {{poem.isFavorite ? 'active' : ''}}">{{poem.isFavorite ? '❤️' : '🤍'}}</text>
+      <text class="like-text">{{poem.isFavorite ? '取消喜欢' : '喜欢'}}</text>
+    </view>
+    <view class="right">
+      <view class="action-btn edit-btn" bindtap="onEdit">✏️ 编辑</view>
+      <view class="action-btn export-btn" bindtap="onExport">📥 导出图片</view>
+    </view>
+  </view>
+</view>
+
+<!-- 加载中 -->
+<view class="loading" wx:else>
+  <text>加载中...</text>
+</view>

@@ -1,0 +1,116 @@
+/* pages/tags/tags.wxss */
+.container {
+  min-height: 100vh;
+  background: #F8F5F0;
+  padding: 0 32rpx 40rpx;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0 24rpx;
+}
+
+.nav .title {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #2C2824;
+  letter-spacing: 2rpx;
+  font-family: "Georgia", "Noto Serif SC", serif;
+}
+
+.nav .count-badge {
+  font-size: 24rpx;
+  color: #8B7A6B;
+  background: #EDE8E2;
+  padding: 8rpx 24rpx;
+  border-radius: 30rpx;
+}
+
+.tag-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6rpx;
+}
+
+.tag-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx 24rpx;
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  border: 1px solid #EDE8E2;
+}
+
+.tag-item .left {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.tag-item .left .tag-name {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #2C2824;
+}
+
+.tag-item .left .tag-count {
+  font-size: 22rpx;
+  color: #8B7A6B;
+  background: #F5F0EA;
+  padding: 4rpx 18rpx;
+  border-radius: 30rpx;
+}
+
+.tag-item .actions {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+
+.tag-item .actions .del-btn {
+  color: #B8ADA3;
+  font-size: 28rpx;
+  padding: 4rpx 8rpx;
+}
+
+.tag-item .actions .arrow {
+  color: #B8ADA3;
+  font-size: 24rpx;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 120rpx 40rpx;
+  text-align: center;
+}
+
+.empty-state .empty-icon {
+  font-size: 100rpx;
+  margin-bottom: 32rpx;
+  opacity: 0.6;
+}
+
+.empty-state .empty-title {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #8B7A6B;
+}
+
+.empty-state .empty-desc {
+  font-size: 26rpx;
+  color: #B8ADA3;
+  margin-top: 12rpx;
+}
+
+.footer-tip {
+  text-align: center;
+  padding: 32rpx 0 8rpx;
+  font-size: 24rpx;
+  color: #B8ADA3;
+}

@@ -1,0 +1,31 @@
+<!-- pages/tags/tags.wxml -->
+<view class="container">
+  <status-bar />
+
+  <view class="nav">
+    <text class="title">🏷️ 所有标签</text>
+    <text class="count-badge">共 {{tags.length}} 个</text>
+  </view>
+
+  <view class="tag-list" wx:if="{{tags.length > 0}}">
+    <view class="tag-item" wx:for="{{tags}}" wx:key="name" bindtap="onTagTap" data-name="{{item.name}}">
+      <view class="left">
+        <text class="tag-name">#{{item.name}}</text>
+        <text class="tag-count">{{item.count}} 首</text>
+      </view>
+      <view class="actions">
+        <text class="del-btn" catchtap="onDeleteTag" data-name="{{item.name}}">⋯</text>
+        <text class="arrow">→</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty-state" wx:else>
+    <text class="empty-icon">🏷️</text>
+    <text class="empty-title">还没有标签</text>
+    <text class="empty-desc">给诗歌添加标签后，它们会出现在这里</text>
+  </view>
+
+  <view class="footer-tip" wx:if="{{tags.length > 0}}">点击标签查看相关诗歌</view>
+</view>

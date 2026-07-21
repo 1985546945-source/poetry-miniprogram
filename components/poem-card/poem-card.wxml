@@ -1,0 +1,23 @@
+<!-- components/poem-card/poem-card.wxml -->
+<view class="poem-card" bindtap="onTap">
+  <view class="head">
+    <text class="title">{{poem.title}}</text>
+    <view class="meta">
+      <text class="author">{{poem.author || '匿名'}}</text>
+      <text class="date"> · {{dateStr}}</text>
+    </view>
+  </view>
+  <view class="content-preview" wx:if="{{poem.content}}">
+    {{poem.content}}
+  </view>
+  <view class="tags" wx:if="{{poem.tags && poem.tags.length}}">
+    <text class="tag" wx:for="{{poem.tags}}" wx:key="index">#{{item}}</text>
+  </view>
+  <view class="mood-preview" wx:if="{{poem.mood}}">
+    <text class="mood-icon">💭</text>
+    <text class="mood-text">“{{poem.mood}}”</text>
+  </view>
+  <view class="footer">
+    <text class="like {{poem.isFavorite ? 'active' : ''}}">{{poem.isFavorite ? '❤️' : '🤍'}} {{poem.isFavorite ? '喜欢' : ''}}</text>
+  </view>
+</view>

@@ -1,0 +1,164 @@
+/* pages/export/export.wxss */
+.container {
+  min-height: 100vh;
+  background: #F8F5F0;
+  padding: 0 32rpx 40rpx;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  padding: 16rpx 0 20rpx;
+  gap: 16rpx;
+}
+
+.nav .back {
+  font-size: 30rpx;
+  color: #8B7A6B;
+  padding: 8rpx 12rpx;
+}
+
+.nav .title {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #2C2824;
+  flex: 1;
+  font-family: "Georgia", "Noto Serif SC", serif;
+}
+
+.section-title {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #2C2824;
+  display: block;
+  margin-bottom: 16rpx;
+}
+
+.template-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12rpx;
+  margin-bottom: 24rpx;
+}
+
+.template-card {
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 16rpx 12rpx 18rpx;
+  border: 3rpx solid #EDE8E2;
+  text-align: center;
+}
+
+.template-card.active {
+  border-color: #9E7B6B;
+  box-shadow: 0 0 0 6rpx rgba(158, 123, 107, 0.12);
+}
+
+.template-card .preview-box {
+  height: 160rpx;
+  border-radius: 12rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10rpx;
+}
+
+.template-card .preview-box .p-title {
+  font-weight: 700;
+  font-size: 24rpx;
+  color: #2C2824;
+  letter-spacing: 2rpx;
+  font-family: "Georgia", "Noto Serif SC", serif;
+}
+
+.template-card .preview-box .p-line {
+  font-size: 18rpx;
+  color: #8B7A6B;
+  margin-top: 2rpx;
+}
+
+.template-card .preview-box .p-tag {
+  font-size: 16rpx;
+  color: #4D453F;
+  background: rgba(0,0,0,0.06);
+  padding: 2rpx 16rpx;
+  border-radius: 20rpx;
+  margin-top: 4rpx;
+}
+
+/* 模板预览样式 */
+.template-white {
+  background: #FFFFFF;
+  border: 1px solid #EDE8E2;
+}
+
+.template-paper {
+  background: #F5F0EA;
+  border: 1px solid #E0D6CC;
+}
+
+.template-gradient {
+  background: linear-gradient(145deg, #F9D9B1, #D4B8C8);
+  border: 1px solid #D4B8C8;
+}
+
+.template-card .name {
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #2C2824;
+  display: block;
+}
+
+.template-card .desc {
+  font-size: 20rpx;
+  color: #B8ADA3;
+  display: block;
+}
+
+.current-poem {
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 20rpx 28rpx;
+  margin-bottom: 24rpx;
+  border: 1px solid #EDE8E2;
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.current-poem .label {
+  font-size: 24rpx;
+  color: #8B7A6B;
+}
+
+.current-poem .name {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #2C2824;
+}
+
+.generate-btn {
+  width: 100%;
+  padding: 28rpx;
+  background: #9E7B6B;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 40rpx;
+  font-size: 32rpx;
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
+
+.generate-btn::after {
+  border: none;
+}
+
+.batch-hint {
+  display: block;
+  text-align: center;
+  font-size: 22rpx;
+  color: #B8ADA3;
+  margin-top: 20rpx;
+}

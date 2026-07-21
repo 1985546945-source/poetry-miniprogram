@@ -1,0 +1,23 @@
+<!-- pages/export-preview/export-preview.wxml -->
+<view class="container">
+  <status-bar />
+
+  <view class="nav">
+    <view class="back" bindtap="onBack">◀ 返回</view>
+    <text class="title">预览</text>
+  </view>
+
+  <view class="preview-wrapper">
+    <view class="phone-frame">
+      <!-- Canvas 绘制区域 -->
+      <canvas type="2d" id="poemCanvas" style="width: 100%; height: auto; aspect-ratio: 2/3; border-radius: 16rpx;"></canvas>
+    </view>
+  </view>
+
+  <view class="action-row">
+    <button class="btn-secondary" bindtap="onRegenerate">重新选择</button>
+    <button class="btn-primary" bindtap="onSave">💾 保存到相册</button>
+  </view>
+
+  <view class="toast-tip">💡 图片已生成，保存后可在相册中查看或分享</view>
+</view>

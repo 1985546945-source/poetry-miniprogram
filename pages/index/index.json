@@ -1,0 +1,7 @@
+{
+  "navigationStyle": "custom",
+  "usingComponents": {
+    "poem-card": "/components/poem-card/poem-card",
+    "status-bar": "/components/status-bar/status-bar"
+  }
+}

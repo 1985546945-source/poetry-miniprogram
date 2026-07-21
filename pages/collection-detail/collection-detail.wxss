@@ -1,0 +1,181 @@
+/* pages/collection-detail/collection-detail.wxss */
+.container {
+  min-height: 100vh;
+  background: #F8F5F0;
+  padding: 0 32rpx 40rpx;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0 20rpx;
+}
+
+.nav .back {
+  font-size: 30rpx;
+  color: #8B7A6B;
+  padding: 8rpx 12rpx;
+}
+
+.nav .title {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #2C2824;
+  flex: 1;
+  text-align: center;
+  font-family: "Georgia", "Noto Serif SC", serif;
+}
+
+.nav .menu {
+  font-size: 36rpx;
+  color: #8B7A6B;
+  padding: 8rpx 12rpx;
+}
+
+/* 头部 */
+.header {
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 28rpx 32rpx;
+  margin-bottom: 24rpx;
+  border: 1px solid #EDE8E2;
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+}
+
+.header .cover {
+  font-size: 56rpx;
+  width: 88rpx;
+  height: 88rpx;
+  background: #F5F0EA;
+  border-radius: 18rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.header .info {
+  flex: 1;
+}
+
+.header .info .name {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #2C2824;
+  display: block;
+}
+
+.header .info .desc {
+  font-size: 26rpx;
+  color: #8B7A6B;
+  display: block;
+  margin-top: 4rpx;
+}
+
+.header .info .count {
+  font-size: 24rpx;
+  color: #B8ADA3;
+  display: block;
+  margin-top: 6rpx;
+}
+
+/* 诗歌列表 */
+.poem-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12rpx;
+}
+
+.poem-item {
+  background: #FFFFFF;
+  border-radius: 16rpx;
+  padding: 20rpx 24rpx;
+  border: 1px solid #EDE8E2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.poem-item .left {
+  flex: 1;
+  overflow: hidden;
+}
+
+.poem-item .left .title {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #2C2824;
+  display: block;
+}
+
+.poem-item .left .meta {
+  font-size: 24rpx;
+  color: #8B7A6B;
+  margin-top: 4rpx;
+}
+
+.poem-item .left .meta .author {
+  margin-right: 4rpx;
+}
+
+.poem-item .left .tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6rpx;
+  margin-top: 6rpx;
+}
+
+.poem-item .left .tags .tag {
+  background: #EDE8E2;
+  padding: 2rpx 16rpx;
+  border-radius: 30rpx;
+  font-size: 20rpx;
+  color: #4D453F;
+}
+
+.poem-item .date-simple {
+  font-size: 22rpx;
+  color: #B8ADA3;
+  flex-shrink: 0;
+  margin-left: 16rpx;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100rpx 40rpx;
+  text-align: center;
+}
+
+.empty-state .empty-icon {
+  font-size: 80rpx;
+  margin-bottom: 24rpx;
+  opacity: 0.6;
+}
+
+.empty-state .empty-title {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #8B7A6B;
+}
+
+.empty-state .empty-desc {
+  font-size: 26rpx;
+  color: #B8ADA3;
+  margin-top: 10rpx;
+}
+
+.empty-state .write-btn {
+  margin-top: 36rpx;
+  padding: 18rpx 56rpx;
+  background: #9E7B6B;
+  color: #FFFFFF;
+  border-radius: 40rpx;
+  font-size: 28rpx;
+  font-family: inherit;
+}

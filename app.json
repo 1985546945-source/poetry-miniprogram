@@ -1,0 +1,47 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/upload/upload",
+    "pages/detail/detail",
+    "pages/collections/collections",
+    "pages/collection-detail/collection-detail",
+    "pages/tags/tags",
+    "pages/profile/profile",
+    "pages/favorites/favorites",
+    "pages/settings/settings",
+    "pages/export/export",
+    "pages/export-preview/export-preview"
+  ],
+  "window": {
+    "navigationBarTitleText": "诗·集",
+    "navigationBarBackgroundColor": "#F8F5F0",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F8F5F0"
+  },
+  "tabBar": {
+    "color": "#B8ADA3",
+    "selectedColor": "#9E7B6B",
+    "backgroundColor": "#FFFFFF",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/index/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/collections/collections",
+        "text": "诗集"
+      },
+      {
+        "pagePath": "pages/tags/tags",
+        "text": "标签"
+      },
+      {
+        "pagePath": "pages/profile/profile",
+        "text": "我的"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

@@ -1,0 +1,214 @@
+/* pages/detail/detail.wxss */
+.container {
+  min-height: 100vh;
+  background: #F8F5F0;
+  padding: 0 32rpx 0;
+}
+
+/* 导航栏 */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0 20rpx;
+}
+
+.nav .back {
+  font-size: 30rpx;
+  color: #8B7A6B;
+  padding: 8rpx 12rpx;
+}
+
+.nav .nav-title {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #2C2824;
+  letter-spacing: 2rpx;
+  font-family: "Georgia", "Noto Serif SC", serif;
+}
+
+.nav .menu {
+  font-size: 36rpx;
+  color: #8B7A6B;
+  padding: 8rpx 12rpx;
+  letter-spacing: 4rpx;
+}
+
+.content-scroll {
+  height: calc(100vh - 200rpx);
+}
+
+/* 标题区 */
+.header-area {
+  text-align: center;
+  padding: 16rpx 0 24rpx;
+}
+
+.poem-title {
+  font-size: 48rpx;
+  font-weight: 700;
+  color: #2C2824;
+  letter-spacing: 4rpx;
+  font-family: "Georgia", "Noto Serif SC", serif;
+  display: block;
+}
+
+.byline {
+  font-size: 26rpx;
+  color: #8B7A6B;
+  margin-top: 12rpx;
+}
+
+.byline .dot {
+  margin: 0 8rpx;
+}
+
+/* 正文 */
+.poem-body {
+  padding: 12rpx 0 8rpx;
+}
+
+.poem-content {
+  font-size: 32rpx;
+  line-height: 2.2;
+  color: #2C2824;
+  white-space: pre-line;
+  font-family: "Georgia", "Noto Serif SC", serif;
+  letter-spacing: 1px;
+}
+
+.divider {
+  border: none;
+  border-top: 1.5px solid #EDE8E2;
+  margin: 32rpx 0 28rpx;
+}
+
+/* 心情随记 */
+.mood-block {
+  background: #F5F0EA;
+  padding: 20rpx 28rpx;
+  border-radius: 20rpx 20rpx 20rpx 8rpx;
+  border-left: 6rpx solid #CDBEB2;
+  display: flex;
+  gap: 16rpx;
+  margin-bottom: 28rpx;
+}
+
+.mood-block .mood-icon {
+  font-size: 32rpx;
+  flex-shrink: 0;
+}
+
+.mood-block .mood-text {
+  font-size: 28rpx;
+  color: #4A443E;
+  line-height: 1.8;
+  flex: 1;
+}
+
+/* 标签 */
+.detail-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  margin-bottom: 24rpx;
+}
+
+.detail-tags .tag {
+  background: #EDE8E2;
+  padding: 8rpx 28rpx;
+  border-radius: 30rpx;
+  font-size: 26rpx;
+  color: #4D453F;
+}
+
+/* 所属诗集 */
+.collections {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  align-items: center;
+  padding: 8rpx 0 4rpx;
+}
+
+.collections .collections-label {
+  font-size: 26rpx;
+  color: #8B7A6B;
+}
+
+.collections .collection-item {
+  background: #EDE8E2;
+  padding: 6rpx 24rpx;
+  border-radius: 30rpx;
+  font-size: 24rpx;
+  color: #4D453F;
+}
+
+/* 底部操作栏 */
+.bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: #FFFFFF;
+  padding: 20rpx 32rpx 36rpx;
+  box-shadow: 0 -4rpx 24rpx rgba(0, 0, 0, 0.04);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 750rpx;
+  margin: 0 auto;
+}
+
+.bottom-bar .left {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  padding: 8rpx 16rpx;
+}
+
+.bottom-bar .left .heart {
+  font-size: 40rpx;
+  color: #B8ADA3;
+  transition: 0.2s;
+}
+
+.bottom-bar .left .heart.active {
+  color: #9E7B6B;
+}
+
+.bottom-bar .left .like-text {
+  font-size: 26rpx;
+  color: #2C2824;
+}
+
+.bottom-bar .right {
+  display: flex;
+  gap: 16rpx;
+}
+
+.bottom-bar .right .action-btn {
+  padding: 14rpx 28rpx;
+  border-radius: 40rpx;
+  font-size: 26rpx;
+  font-family: inherit;
+}
+
+.bottom-bar .right .edit-btn {
+  background: #EDE8E2;
+  color: #4D453F;
+}
+
+.bottom-bar .right .export-btn {
+  background: #9E7B6B;
+  color: #FFFFFF;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #B8ADA3;
+  font-size: 28rpx;
+}

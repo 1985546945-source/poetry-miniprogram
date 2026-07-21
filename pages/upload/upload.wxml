@@ -1,0 +1,76 @@
+<!-- pages/upload/upload.wxml -->
+<view class="container">
+  <!-- 安全区 -->
+  <status-bar />
+
+  <!-- 导航栏 -->
+  <view class="nav">
+    <view class="back" bindtap="onBack">◀ 返回</view>
+    <view class="nav-title">{{isEdit ? '编辑诗歌' : '写新诗'}}</view>
+    <view class="publish-btn {{canPublish ? '' : 'disabled'}}" bindtap="onPublish">
+      {{isEdit ? '保存' : '发布'}}
+    </view>
+  </view>
+
+  <!-- 表单 -->
+  <scroll-view class="form-scroll" scroll-y enhanced show-scrollbar="{{false}}">
+    <!-- 标题 -->
+    <view class="form-group">
+      <label>📝 标题 <text class="required">*</text></label>
+      <input class="form-input" placeholder="给这首诗取个名字..." value="{{title}}" bindinput="onTitleInput" maxlength="50" />
+    </view>
+
+    <!-- 作者 -->
+    <view class="form-group">
+      <label>✍️ 作者 <text class="required">*</text></label>
+      <input class="form-input" placeholder="请输入作者名..." value="{{author}}" bindinput="onAuthorInput" maxlength="20" />
+    </view>
+
+    <!-- 正文 -->
+    <view class="form-group">
+      <label>📄 正文 <text class="required">*</text></label>
+      <textarea class="form-textarea" placeholder="写下你的诗句..." value="{{content}}" bindinput="onContentInput" auto-height maxlength="5000" />
+    </view>
+
+    <!-- 标签 -->
+    <view class="form-group">
+      <label>🏷️ 标签 <text class="hint">（回车添加，1-5个）</text></label>
+      <view class="tag-area">
+        <view class="tag" wx:for="{{tags}}" wx:key="index">
+          <text>#{{item}}</text>
+          <text class="tag-del" data-index="{{index}}" bindtap="onRemoveTag">×</text>
+        </view>
+        <input class="tag-input" placeholder="输入标签..." value="{{tagInput}}" bindinput="onTagInput" bindconfirm="onTagConfirm" />
+      </view>
+    </view>
+
+    <!-- 心情随记 -->
+    <view class="form-group">
+      <label>💭 心情随记 <text class="hint">（选填）</text></label>
+      <textarea class="form-textarea mood-textarea" placeholder="写下此刻的心情…" value="{{mood}}" bindinput="onMoodInput" auto-height maxlength="200" />
+    </view>
+
+    <!-- 所属诗集 -->
+    <view class="form-group">
+      <label>📚 所属诗集</label>
+      <view class="collection-options">
+        <view class="opt {{item.selected ? 'active' : ''}}" wx:for="{{collections}}" wx:key="id" data-index="{{index}}" bindtap="onCollectionToggle">
+          <text>{{item.selected ? '☑' : '☐'}}</text>
+          <text>{{item.name}}</text>
+        </view>
+        <view class="opt new-btn" bindtap="onNewCollection">+ 新建</view>
+      </view>
+    </view>
+
+    <!-- 喜欢 -->
+    <view class="form-group">
+      <view class="like-toggle" bindtap="onToggleFavorite">
+        <text class="heart {{isFavorite ? 'active' : ''}}">{{isFavorite ? '❤️' : '🤍'}}</text>
+        <text class="label">喜欢这首诗</text>
+      </view>
+    </view>
+
+    <!-- 底部占位 -->
+    <view style="height: 40rpx;"></view>
+  </scroll-view>
+</view>

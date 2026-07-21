@@ -1,0 +1,128 @@
+/* pages/collections/collections.wxss */
+.container {
+  min-height: 100vh;
+  background: #F8F5F0;
+  padding: 0 32rpx 40rpx;
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0 24rpx;
+}
+
+.nav .title {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #2C2824;
+  letter-spacing: 2rpx;
+  font-family: "Georgia", "Noto Serif SC", serif;
+}
+
+.nav .new-btn {
+  padding: 14rpx 32rpx;
+  background: #9E7B6B;
+  color: #FFFFFF;
+  border-radius: 30rpx;
+  font-size: 26rpx;
+  font-family: inherit;
+}
+
+.collection-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+
+.collection-card {
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 24rpx 28rpx;
+  border: 1px solid #EDE8E2;
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+
+.collection-card .cover {
+  font-size: 44rpx;
+  width: 72rpx;
+  height: 72rpx;
+  background: #F5F0EA;
+  border-radius: 16rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.collection-card .info {
+  flex: 1;
+  overflow: hidden;
+}
+
+.collection-card .info .name {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: #2C2824;
+  display: block;
+}
+
+.collection-card .info .desc {
+  font-size: 24rpx;
+  color: #8B7A6B;
+  display: block;
+  margin-top: 4rpx;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.collection-card .count {
+  font-size: 24rpx;
+  color: #B8ADA3;
+  flex-shrink: 0;
+}
+
+.collection-card .arrow {
+  color: #B8ADA3;
+  font-size: 28rpx;
+}
+
+.empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 120rpx 40rpx;
+  text-align: center;
+}
+
+.empty-state .empty-icon {
+  font-size: 100rpx;
+  margin-bottom: 32rpx;
+  opacity: 0.6;
+}
+
+.empty-state .empty-title {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: #8B7A6B;
+}
+
+.empty-state .empty-desc {
+  font-size: 26rpx;
+  color: #B8ADA3;
+  margin-top: 12rpx;
+}
+
+.empty-state .write-btn {
+  margin-top: 40rpx;
+  padding: 20rpx 60rpx;
+  background: #9E7B6B;
+  color: #FFFFFF;
+  border-radius: 40rpx;
+  font-size: 28rpx;
+  font-family: inherit;
+}

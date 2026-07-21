@@ -1,0 +1,85 @@
+<!-- pages/profile/profile.wxml -->
+<view class="container">
+  <status-bar />
+
+  <view class="nav">
+    <text class="title">👤 我的</text>
+  </view>
+
+  <!-- 笔名区域 -->
+  <view class="pen-section" bindtap="onEditPenName">
+    <view class="left">
+      <view class="avatar">✍️</view>
+      <view class="info">
+        <text class="name">{{penName}}</text>
+        <text class="label">笔名 · 点击修改</text>
+      </view>
+    </view>
+    <text class="edit-hint">修改 →</text>
+  </view>
+
+  <!-- 统计卡片 -->
+  <view class="stats">
+    <view class="item">
+      <text class="num">{{stats.poems}}</text>
+      <text class="lbl">📖 诗歌</text>
+    </view>
+    <view class="item">
+      <text class="num">{{stats.collections}}</text>
+      <text class="lbl">📚 诗集</text>
+    </view>
+    <view class="item">
+      <text class="num">{{stats.tags}}</text>
+      <text class="lbl">🏷️ 标签</text>
+    </view>
+    <view class="item">
+      <text class="num">{{stats.favorites}}</text>
+      <text class="lbl">❤️ 喜欢</text>
+    </view>
+  </view>
+
+  <!-- 功能列表 -->
+  <view class="menu-list">
+    <view class="menu-item" bindtap="onFavoritesTap">
+      <view class="left">
+        <text class="icon">❤️</text>
+        <text>我喜欢的诗</text>
+      </view>
+      <text class="arrow">→</text>
+    </view>
+    <view class="menu-divider"></view>
+    <view class="menu-item" bindtap="onBackupTap">
+      <view class="left">
+        <text class="icon">📤</text>
+        <text>数据备份（导出）</text>
+      </view>
+      <text class="arrow">→</text>
+    </view>
+    <view class="menu-divider"></view>
+    <view class="menu-item" bindtap="onRestoreTap">
+      <view class="left">
+        <text class="icon">📥</text>
+        <text>数据恢复（导入）</text>
+      </view>
+      <text class="arrow">→</text>
+    </view>
+    <view class="menu-divider"></view>
+    <view class="menu-item" bindtap="onSettingsTap">
+      <view class="left">
+        <text class="icon">⚙️</text>
+        <text>设置</text>
+      </view>
+      <text class="arrow">→</text>
+    </view>
+    <view class="menu-divider"></view>
+    <view class="menu-item" bindtap="onAboutTap">
+      <view class="left">
+        <text class="icon">ℹ️</text>
+        <text>关于 / 使用说明</text>
+      </view>
+      <text class="arrow">→</text>
+    </view>
+  </view>
+
+  <view class="version">诗·集 · 为你收纳诗意</view>
+</view>

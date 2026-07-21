@@ -1,0 +1,3 @@
+<!-- components/status-bar/status-bar.wxml -->
+<view class="status-placeholder" style="height: {{statusBarHeight}}px;"></view>
+<view class="capsule-placeholder" style="height: {{capsuleButtonHeight}}px;"></view>

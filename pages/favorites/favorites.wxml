@@ -1,0 +1,34 @@
+<!-- pages/favorites/favorites.wxml -->
+<view class="container">
+  <status-bar />
+
+  <view class="nav">
+    <view class="back" bindtap="onBack">◀ 返回</view>
+    <text class="title">❤️ 我喜欢的诗</text>
+    <text class="count">{{poems.length}} 首</text>
+  </view>
+
+  <view class="poem-list" wx:if="{{poems.length > 0}}">
+    <view class="poem-card" wx:for="{{poems}}" wx:key="id" bindtap="onPoemTap" data-id="{{item.id}}">
+      <view class="head">
+        <text class="title">{{item.title}}</text>
+        <text class="meta">{{item.author || '匿名'}} · {{item.dateStr}}</text>
+      </view>
+      <text class="content-preview">{{item.content}}</text>
+      <view class="tags" wx:if="{{item.tags && item.tags.length}}">
+        <text class="tag" wx:for="{{item.tags}}" wx:for-item="tag" wx:key="*this">#{{tag}}</text>
+      </view>
+      <view class="footer">
+        <text class="unlike" catchtap="onUnlike" data-id="{{item.id}}">❤️ 取消喜欢</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 空状态 -->
+  <view class="empty-state" wx:else>
+    <text class="empty-icon">❤️</text>
+    <text class="empty-title">还没有喜欢的诗</text>
+    <text class="empty-desc">去首页发现让你心动的诗歌吧</text>
+    <button class="write-btn" bindtap="onGoHome">📖 去首页</button>
+  </view>
+</view>

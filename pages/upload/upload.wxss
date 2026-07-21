@@ -1,0 +1,206 @@
+/* pages/upload/upload.wxss */
+.container {
+  min-height: 100vh;
+  background: #F8F5F0;
+  padding: 0 32rpx 40rpx;
+}
+
+/* 导航栏 */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0 24rpx;
+}
+
+.nav .back {
+  font-size: 30rpx;
+  color: #8B7A6B;
+  padding: 8rpx 12rpx;
+}
+
+.nav .nav-title {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #2C2824;
+  letter-spacing: 2rpx;
+  font-family: "Georgia", "Noto Serif SC", serif;
+}
+
+.nav .publish-btn {
+  padding: 14rpx 36rpx;
+  background: #9E7B6B;
+  color: #FFFFFF;
+  border-radius: 40rpx;
+  font-size: 28rpx;
+  font-family: inherit;
+}
+
+.nav .publish-btn.disabled {
+  background: #D9D0C8;
+  color: #B8ADA3;
+}
+
+.form-scroll {
+  height: calc(100vh - 140rpx);
+}
+
+/* 表单组 */
+.form-group {
+  margin-bottom: 28rpx;
+}
+
+.form-group label {
+  display: block;
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #2C2824;
+  margin-bottom: 10rpx;
+}
+
+.form-group label .required {
+  color: #C0392B;
+  margin-left: 4rpx;
+}
+
+.form-group label .hint {
+  font-weight: 400;
+  color: #B8ADA3;
+  font-size: 24rpx;
+  margin-left: 8rpx;
+}
+
+.form-input {
+  width: 100%;
+  height: 80rpx;
+  padding: 0 28rpx;
+  border: 1px solid #EDE8E2;
+  border-radius: 16rpx;
+  font-size: 28rpx;
+  font-family: inherit;
+  background: #FFFFFF;
+  color: #2C2824;
+  box-sizing: border-box;
+}
+
+.form-input:focus {
+  border-color: #9E7B6B;
+  box-shadow: 0 0 0 4rpx rgba(158, 123, 107, 0.08);
+}
+
+.form-textarea {
+  width: 100%;
+  min-height: 160rpx;
+  padding: 20rpx 28rpx;
+  border: 1px solid #EDE8E2;
+  border-radius: 16rpx;
+  font-size: 28rpx;
+  font-family: inherit;
+  background: #FFFFFF;
+  color: #2C2824;
+  box-sizing: border-box;
+  line-height: 1.7;
+}
+
+.form-textarea:focus {
+  border-color: #9E7B6B;
+  box-shadow: 0 0 0 4rpx rgba(158, 123, 107, 0.08);
+}
+
+.mood-textarea {
+  min-height: 80rpx;
+}
+
+/* 标签区域 */
+.tag-area {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+  padding: 16rpx 20rpx;
+  border: 1px solid #EDE8E2;
+  border-radius: 16rpx;
+  background: #FFFFFF;
+  min-height: 80rpx;
+  align-items: center;
+}
+
+.tag-area .tag {
+  background: #EDE8E2;
+  padding: 6rpx 16rpx 6rpx 24rpx;
+  border-radius: 30rpx;
+  font-size: 26rpx;
+  color: #4D453F;
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+
+.tag-area .tag .tag-del {
+  color: #B8ADA3;
+  font-size: 28rpx;
+  padding: 0 4rpx;
+}
+
+.tag-area .tag-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 26rpx;
+  font-family: inherit;
+  min-width: 120rpx;
+  padding: 4rpx 0;
+  background: transparent;
+}
+
+/* 诗集选择 */
+.collection-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+
+.collection-options .opt {
+  padding: 12rpx 24rpx;
+  border-radius: 30rpx;
+  border: 1.5px solid #EDE8E2;
+  font-size: 26rpx;
+  color: #4D453F;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+}
+
+.collection-options .opt.active {
+  border-color: #9E7B6B;
+  background: #F5F0EA;
+}
+
+.collection-options .new-btn {
+  border: 1.5px dashed #B8ADA3;
+  color: #8B7A6B;
+  background: transparent;
+}
+
+/* 喜欢开关 */
+.like-toggle {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+  padding: 12rpx 0;
+}
+
+.like-toggle .heart {
+  font-size: 44rpx;
+  color: #B8ADA3;
+  transition: 0.2s;
+}
+
+.like-toggle .heart.active {
+  color: #9E7B6B;
+}
+
+.like-toggle .label {
+  font-size: 28rpx;
+  color: #2C2824;
+}

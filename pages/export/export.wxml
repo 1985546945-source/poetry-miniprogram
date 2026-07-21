@@ -1,0 +1,51 @@
+<!-- pages/export/export.wxml -->
+<view class="container">
+  <status-bar />
+
+  <view class="nav">
+    <view class="back" bindtap="onBack">◀ 返回</view>
+    <text class="title">📥 导出为图片</text>
+  </view>
+
+  <text class="section-title">选择模板</text>
+
+  <view class="template-grid">
+    <view class="template-card {{selectedTemplate === 'white' ? 'active' : ''}}" bindtap="onSelectTemplate" data-template="white">
+      <view class="preview-box template-white">
+        <text class="p-title">黄昏的树影</text>
+        <text class="p-line">南风 · 2026.06.21</text>
+        <text class="p-tag">#自然 #黄昏</text>
+      </view>
+      <text class="name">极简白</text>
+      <text class="desc">干净克制</text>
+    </view>
+
+    <view class="template-card {{selectedTemplate === 'paper' ? 'active' : ''}}" bindtap="onSelectTemplate" data-template="paper">
+      <view class="preview-box template-paper">
+        <text class="p-title">黄昏的树影</text>
+        <text class="p-line">南风 · 2026.06.21</text>
+        <text class="p-tag">#自然 #黄昏</text>
+      </view>
+      <text class="name">宣纸肌理</text>
+      <text class="desc">古典温润</text>
+    </view>
+
+    <view class="template-card {{selectedTemplate === 'gradient' ? 'active' : ''}}" bindtap="onSelectTemplate" data-template="gradient">
+      <view class="preview-box template-gradient">
+        <text class="p-title">黄昏的树影</text>
+        <text class="p-line">南风 · 2026.06.21</text>
+        <text class="p-tag">#自然 #黄昏</text>
+      </view>
+      <text class="name">暮色渐变</text>
+      <text class="desc">诗意氛围</text>
+    </view>
+  </view>
+
+  <view class="current-poem">
+    <text class="label">当前诗歌</text>
+    <text class="name">《{{poem.title}}》</text>
+  </view>
+
+  <button class="generate-btn" bindtap="onGenerate">✨ 生成图片</button>
+  <text class="batch-hint">💡 目前仅支持单首导出，批量导出功能开发中</text>
+</view>

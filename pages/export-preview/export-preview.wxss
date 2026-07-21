@@ -1,0 +1,158 @@
+/* pages/export-preview/export-preview.wxss */
+.container {
+  min-height: 100vh;
+  background: #F8F5F0;
+  padding: 0 32rpx 40rpx;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  padding: 16rpx 0 20rpx;
+  gap: 16rpx;
+}
+
+.nav .back {
+  font-size: 30rpx;
+  color: #8B7A6B;
+  padding: 8rpx 12rpx;
+}
+
+.nav .title {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #2C2824;
+  flex: 1;
+  font-family: "Georgia", "Noto Serif SC", serif;
+}
+
+.preview-wrapper {
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  padding: 20rpx;
+  margin-bottom: 24rpx;
+  border: 1px solid #EDE8E2;
+}
+
+.phone-frame {
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  overflow: hidden;
+  border: 1px solid #EDE8E2;
+}
+
+.phone-frame canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* 加载状态 */
+.loading-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 120rpx 40rpx;
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  border: 1px solid #EDE8E2;
+  margin-bottom: 24rpx;
+}
+
+.loading-state .loading-icon {
+  font-size: 80rpx;
+  margin-bottom: 24rpx;
+}
+
+.loading-state .loading-text {
+  font-size: 28rpx;
+  color: #8B7A6B;
+}
+
+/* 错误状态 */
+.error-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 100rpx 40rpx;
+  background: #FFFFFF;
+  border-radius: 24rpx;
+  border: 1px solid #EDE8E2;
+  margin-bottom: 24rpx;
+}
+
+.error-state .error-icon {
+  font-size: 80rpx;
+  margin-bottom: 24rpx;
+}
+
+.error-state .error-text {
+  font-size: 28rpx;
+  color: #8B7A6B;
+}
+
+.error-state .retry-btn {
+  margin-top: 36rpx;
+  padding: 18rpx 56rpx;
+  background: #9E7B6B;
+  color: #FFFFFF;
+  border-radius: 40rpx;
+  font-size: 28rpx;
+  font-family: inherit;
+  border: none;
+}
+
+.error-state .retry-btn::after {
+  border: none;
+}
+
+.action-row {
+  display: flex;
+  gap: 16rpx;
+}
+
+.action-row .btn-primary {
+  flex: 2;
+  padding: 28rpx;
+  background: #9E7B6B;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 40rpx;
+  font-size: 30rpx;
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
+
+.action-row .btn-primary::after {
+  border: none;
+}
+
+.action-row .btn-secondary {
+  flex: 1;
+  padding: 28rpx;
+  background: #EDE8E2;
+  color: #4D453F;
+  border: none;
+  border-radius: 40rpx;
+  font-size: 28rpx;
+  font-family: inherit;
+  border: none;
+  outline: none;
+}
+
+.action-row .btn-secondary::after {
+  border: none;
+}
+
+.toast-tip {
+  text-align: center;
+  font-size: 24rpx;
+  color: #8B7A6B;
+  margin-top: 20rpx;
+  padding: 16rpx;
+  background: #EDE8E2;
+  border-radius: 16rpx;
+}

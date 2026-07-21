@@ -1,0 +1,171 @@
+/* pages/settings/settings.wxss */
+.container {
+  min-height: 100vh;
+  background: #F8F5F0;
+  padding: 0 32rpx 40rpx;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  padding: 16rpx 0 24rpx;
+  gap: 16rpx;
+}
+
+.nav .back {
+  font-size: 30rpx;
+  color: #8B7A6B;
+  padding: 8rpx 12rpx;
+}
+
+.nav .title {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #2C2824;
+  flex: 1;
+  font-family: "Georgia", "Noto Serif SC", serif;
+}
+
+/* 设置组 */
+.setting-group {
+  background: #FFFFFF;
+  border-radius: 20rpx;
+  padding: 28rpx 28rpx 24rpx;
+  margin-bottom: 24rpx;
+  border: 1px solid #EDE8E2;
+}
+
+.setting-group .group-title {
+  font-size: 24rpx;
+  font-weight: 600;
+  color: #8B7A6B;
+  display: block;
+  margin-bottom: 16rpx;
+  letter-spacing: 2rpx;
+}
+
+/* 字体选项 */
+.font-options {
+  display: flex;
+  gap: 12rpx;
+}
+
+.font-options .opt {
+  flex: 1;
+  padding: 16rpx 0;
+  text-align: center;
+  border-radius: 30rpx;
+  border: 1.5px solid #EDE8E2;
+  background: #FFF;
+  font-size: 26rpx;
+  color: #4D453F;
+}
+
+.font-options .opt.active {
+  border-color: #9E7B6B;
+  background: #9E7B6B;
+  color: #FFF;
+}
+
+.font-options .opt .size-label {
+  display: block;
+  font-size: 20rpx;
+  font-weight: 400;
+  color: #B8ADA3;
+  margin-top: 2rpx;
+}
+
+.font-options .opt.active .size-label {
+  color: rgba(255,255,255,0.7);
+}
+
+/* 预览文字 */
+.preview-text {
+  margin-top: 16rpx;
+  padding: 20rpx 24rpx;
+  background: #F8F5F0;
+  border-radius: 16rpx;
+  color: #2C2824;
+  line-height: 1.8;
+}
+
+.preview-text .p-title {
+  font-weight: 700;
+  letter-spacing: 2rpx;
+  font-family: "Georgia", "Noto Serif SC", serif;
+}
+
+.preview-text .p-body {
+  margin-top: 4rpx;
+  color: #4A443E;
+}
+
+.preview-text .p-small {
+  font-size: 13px;
+  color: #8B7A6B;
+  margin-top: 6rpx;
+}
+
+/* 开关行 */
+.switch-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8rpx 0;
+}
+
+.switch-row .label {
+  font-size: 28rpx;
+  color: #2C2824;
+}
+
+.switch-row .label .sub {
+  display: block;
+  font-size: 22rpx;
+  color: #B8ADA3;
+  font-weight: 400;
+  margin-top: 2rpx;
+}
+
+.switch {
+  width: 88rpx;
+  height: 48rpx;
+  background: #D9D0C8;
+  border-radius: 48rpx;
+  position: relative;
+  transition: 0.25s;
+  flex-shrink: 0;
+}
+
+.switch.on {
+  background: #9E7B6B;
+}
+
+.switch .knob {
+  width: 40rpx;
+  height: 40rpx;
+  background: #FFF;
+  border-radius: 50%;
+  position: absolute;
+  top: 4rpx;
+  left: 4rpx;
+  transition: 0.25s;
+  box-shadow: 0 2rpx 8rpx rgba(0,0,0,0.12);
+}
+
+.switch.on .knob {
+  left: 44rpx;
+}
+
+.divider {
+  height: 1px;
+  background: #EDE8E2;
+  margin: 16rpx 0;
+}
+
+.version {
+  text-align: center;
+  font-size: 24rpx;
+  color: #B8ADA3;
+  padding-top: 16rpx;
+}

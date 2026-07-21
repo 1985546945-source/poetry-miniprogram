@@ -1,0 +1,9 @@
+/* components/status-bar/status-bar.wxss */
+.status-placeholder {
+  width: 100%;
+  background: transparent;
+}
+.capsule-placeholder {
+  width: 100%;
+  background: transparent;
+}

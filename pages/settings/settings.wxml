@@ -1,0 +1,54 @@
+<!-- pages/settings/settings.wxml -->
+<view class="container">
+  <status-bar />
+
+  <view class="nav">
+    <view class="back" bindtap="onBack">◀ 返回</view>
+    <text class="title">⚙️ 设置</text>
+  </view>
+
+  <!-- 字体大小 -->
+  <view class="setting-group">
+    <text class="group-title">📝 字体大小</text>
+    <view class="font-options">
+      <view class="opt {{fontSize === 'small' ? 'active' : ''}}" bindtap="onFontSizeTap" data-size="small">
+        小
+        <text class="size-label">14px</text>
+      </view>
+      <view class="opt {{fontSize === 'medium' ? 'active' : ''}}" bindtap="onFontSizeTap" data-size="medium">
+        中
+        <text class="size-label">16px</text>
+      </view>
+      <view class="opt {{fontSize === 'large' ? 'active' : ''}}" bindtap="onFontSizeTap" data-size="large">
+        大
+        <text class="size-label">18px</text>
+      </view>
+    </view>
+    <view class="preview-text" style="font-size: {{fontSizeMap[fontSize] || 16}}px;">
+      <view class="p-title">黄昏的树影</view>
+      <view class="p-body">树影在夕光里拉长，像一封未曾寄出的信。</view>
+      <view class="p-small">#自然 · 南风 · 2026.06.21</view>
+    </view>
+  </view>
+
+  <!-- 其他设置 -->
+  <view class="setting-group">
+    <text class="group-title">⚙️ 其他</text>
+    <view class="switch-row">
+      <view class="label">
+        备份提醒
+        <text class="sub">定期提醒您导出数据备份</text>
+      </view>
+      <view class="switch {{backupReminder ? 'on' : ''}}" bindtap="onToggleBackupReminder">
+        <view class="knob"></view>
+      </view>
+    </view>
+    <view class="divider"></view>
+    <view class="switch-row">
+      <text class="label">版本 1.0.0</text>
+      <text style="font-size:22rpx;color:#B8ADA3;">已是最新</text>
+    </view>
+  </view>
+
+  <view class="version">诗·集 · 为你收纳诗意</view>
+</view>
